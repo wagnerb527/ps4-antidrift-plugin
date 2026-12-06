@@ -111,5 +111,6 @@ extern "C" {
         if (hook_read_state.active) rw_mem(hook_read_state.target, hook_read_state.orig_bytes, 12, 1);
         if (hook_read.active) rw_mem(hook_read.target, hook_read.orig_bytes, 12, 1);
         return 0;
-    }
+
+}
 }
